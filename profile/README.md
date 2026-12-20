@@ -16,4 +16,4 @@ BLOCKz builds firmware, tools, and services for embedded systems and IoT — wit
 
 ---
 
-*Part of the Vemox / p1mo brand family.*
+*Part of the Vemox brand family.*
